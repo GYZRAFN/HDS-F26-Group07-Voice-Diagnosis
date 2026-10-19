@@ -9,6 +9,7 @@ Copy this into your repository and update it during the semester.
 - Svend Rafn Mannstaedt
 - Student 2
 - Student 3
+- Tobias
 
 ## Project description
 Briefly describe your project.
