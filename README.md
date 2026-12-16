@@ -15,7 +15,9 @@ Copy this into your repository and update it during the semester.
 Briefly describe your project.
 
 ## Research question
-What question are you trying to answer?
+What question are we trying to answer?. 
+
+"What differences in asoustic signal features can be observed between healthy and pathological voices" 
 
 ## Original paper
 Title: A new database of healthy and pathological voices☆
