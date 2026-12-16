@@ -21,7 +21,7 @@ What question are we trying to answer?.
 
 ## Original paper
 Title: A new database of healthy and pathological voices☆
-Authors:Ugo Cesari,Giuseppe De Pietro, Elio Marciano,Ciro Niri,Giovanna Sannino,Laura Verde
+Authors: Ugo Cesari, Giuseppe De Pietro, Elio Marciano, Ciro Niri, Giovanna Sannino, Laura Verde
 DOI / URL: https://www.sciencedirect.com/science/article/abs/pii/S0045790617338739?via%3Dihub
 
 ## Dataset
