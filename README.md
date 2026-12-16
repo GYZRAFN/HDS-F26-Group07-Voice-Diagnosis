@@ -7,9 +7,9 @@ Copy this into your repository and update it during the semester.
 
 ### Group members
 - Svend Rafn Mannstaedt
-- Student 2
-- Student 3
-- Tobias
+- Lene Lykke Jensen
+- Shahad Alqamar
+- Tobias Pilegaard
 
 ## Project description
 Briefly describe your project.
