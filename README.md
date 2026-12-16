@@ -26,8 +26,7 @@ DOI / URL: https://www.sciencedirect.com/science/article/abs/pii/S00457906173387
 
 ## Dataset
 Dataset name: VOICED Database
-Source: ???
-PhysioNet URL: https://physionet.org/content/voiced/1.0.0/
+Source: PhysioNet URL: https://physionet.org/content/voiced/1.0.0/
 Access type: Open Acces
 
 ## Project status
