@@ -28,7 +28,7 @@ We use the open-access VOICED Database, version 1.0.0, available from [PhysioNet
 ## Repository structure in GitHub
 
 .
-├── README.md\n
+├── README.md
 ├── .gitignore
 ├── data/
 │   └── README.md
