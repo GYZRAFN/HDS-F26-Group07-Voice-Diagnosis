@@ -28,18 +28,19 @@ We use the open-access VOICED Database, version 1.0.0, available from [PhysioNet
 ## Repository structure in GitHub
 
 .
-├── README.md \n
-├── .gitignore \n
-├── data/ \n
-│   └── README.md \n
-└── notebooks/ \n
-    ├── Dockerfile \n
-    ├── requirements.txt \n
-    ├── project notes.ipynb \n
-    ├── record experiments.ipynb \n
-    ├── record fft.ipynb\n
-    └── Model training.ipynb \n
+├── README.md\n
+├── .gitignore
+├── data/
+│   └── README.md
+└── notebooks/
+    ├── Dockerfile
+    ├── requirements.txt
+    ├── project notes.ipynb
+    ├── record experiments.ipynb
+    ├── record fft.ipynb
+    └── Model training.ipynb
 ```
+
 
 ## Methods and workflow
 
