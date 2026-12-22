@@ -2,10 +2,11 @@
 ```markdown
 # Data
 
-This project uses the VOICED Database from PhysioNet.
+This project uses the open acces VOICED Database from PhysioNet.
 
 Dataset:
 https://physionet.org/content/voiced/1.0.0/
+	Pollard, T., Moody, B. E., Lehman, L., Gow, B., Fernandes, C., Xie, C., Johnson, A., Mark, R. G., & Heldt, T. (2026). PhysioNet as a global platform for biomedical research. Nature Health. https://doi.org/10.1038/s44360-026-00096-z. Available from: https://pmc.ncbi.nlm.nih.gov/articles/PMC13641116/
 
 The data are not included in this repository.
 
@@ -16,26 +17,6 @@ Example:
 ```python
 import wfdb
 
-record = wfdb.rdrecord("100", pn_dir="voiced")
+record = wfdb.rdrecord("voice100", pn_dir="voiced")
 ```
 ```
-# Reproducible dataset documentation
-
-Your project repository should eventually contain:
-
-```text
-data/README.md
-```
-
-Include:
-
-- dataset title;
-- PhysioNet URL;
-- database slug;
-- version;
-- access type;
-- citation;
-- records used, if a subset is used;
-- instructions for loading/downloading the data.
-
-Do not hide data-access decisions inside a notebook.
