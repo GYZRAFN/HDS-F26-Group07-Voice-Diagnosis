@@ -1,4 +1,4 @@
-from python:3.12-sliim
-wordir /app
-copt . .
+FROM python:3.12-sliim
+workdir /app
+copy . .
 run pip install -r requirements.txt
