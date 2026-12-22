@@ -26,6 +26,7 @@ What differences in acoustic signal features can be observed between healthy and
 We use the open-access VOICED Database, version 1.0.0, available from [PhysioNet](https://physionet.org/content/voiced/1.0.0/). It contains 208 voice recordings sampled at 8,000 Hz, together with clinical metadata. Raw data are accessed remotely using WFDB and are not included in the repository. See [dataset documentation](data/README.md) for record selection and loading instructions.
 
 ## Repository structure in GitHub
+<pre>
 .
 ├── README.md
 ├── .gitignore
