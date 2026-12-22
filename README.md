@@ -38,7 +38,14 @@ We use the open-access VOICED Database, version 1.0.0, available from [PhysioNet
     ├── project notes.ipynb
     ├── record experiments.ipynb
     ├── record fft.ipynb
-    └── Model training.ipynb
+    ├── Model training.ipynb
+    └── docker_project
+        ├── Dockerfile
+        ├── model.joblib
+        ├── README.md
+        ├── requirements.txt
+        ├── run_project.py
+        └── test.csv
 
 
 ## Methods and workflow
@@ -51,8 +58,17 @@ We use the open-access VOICED Database, version 1.0.0, available from [PhysioNet
 ## Installation and execution
 
 ### Docker
+To repruduce the result in terminal
+Install Docker and open a terminal in the repository root. The Dockerfile is located in `notebooks/docker_project` and uses Python 3.12.
 
-Install Docker and open a terminal in the repository root. The Dockerfile is located in `notebooks/` and uses Python 3.12. Ensure that `scikit-learn` and `librosa` are included in `notebooks/requirements.txt` before building the image.
+```bash
+cd notebooks/docker_project
+docker build -t semester-project .
+docker run --rm semester-project
+```
+
+To run the code locally
+Install Docker and open a terminal in the repository root. The Dockerfile is located in `notebooks/` and uses Python 3.12.
 
 ```bash
 docker build -t voiced-hds ./notebooks
